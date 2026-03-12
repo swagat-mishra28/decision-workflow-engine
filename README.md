@@ -173,3 +173,7 @@ tests/test_workflow.py
 ## Conclusion
 
 This implementation demonstrates a modular, configurable workflow system capable of handling rule evaluation, dependency failures, retries, idempotent processing, and auditability.
+
+## Future Work
+
+Persistent state storage and asynchronous task queues (e.g., Redis or Kafka) can be integrated for scalable workflow execution.
