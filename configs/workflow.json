@@ -1,0 +1,19 @@
+{
+  "workflow_name": "loan_application_workflow",
+  "steps": [
+    {
+      "step_name": "validate_input",
+      "type": "validation"
+    },
+    {
+      "step_name": "credit_check",
+      "type": "rule",
+      "condition": "credit_score >= 700"
+    },
+    {
+      "step_name": "manual_review",
+      "type": "manual",
+      "condition": "credit_score < 700"
+    }
+  ]
+}
